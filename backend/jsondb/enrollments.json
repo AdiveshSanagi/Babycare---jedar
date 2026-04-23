@@ -1,0 +1,47 @@
+[
+  {
+    "enrollment_id": "e816bf29-b5d3-4470-a09f-0a01093177f1",
+    "user_id": "3b473d1e-c1ba-4f8f-b48c-5ede7fc4d5db",
+    "course_id": "course_001",
+    "completed": true,
+    "progress": 100,
+    "enrolled_at": "2026-04-22T13:55:29.550547+00:00",
+    "completed_at": "2026-04-22T13:55:29.602703+00:00"
+  },
+  {
+    "enrollment_id": "8c063e7b-95a3-4651-9d9c-71af95b8faa0",
+    "user_id": "77969a92-fc05-416e-b7ae-02e1c09b6904",
+    "course_id": "course_001",
+    "completed": true,
+    "progress": 100,
+    "enrolled_at": "2026-04-22T14:43:24.228652+00:00",
+    "completed_at": "2026-04-22T14:43:52.854621+00:00"
+  },
+  {
+    "enrollment_id": "9e249b75-ac9d-4d0f-a61d-abbc35269361",
+    "user_id": "77969a92-fc05-416e-b7ae-02e1c09b6904",
+    "course_id": "course_002",
+    "completed": false,
+    "progress": 0,
+    "enrolled_at": "2026-04-22T15:22:12.164947+00:00",
+    "completed_at": null
+  },
+  {
+    "enrollment_id": "5ab26796-a058-4ee4-8fdd-a689ef0b8046",
+    "user_id": "3d4c2212-c835-4bb4-8abb-11aa1514257d",
+    "course_id": "course_001",
+    "completed": false,
+    "progress": 0,
+    "enrolled_at": "2026-04-22T16:19:17.978876+00:00",
+    "completed_at": null
+  },
+  {
+    "enrollment_id": "bf1b2e06-b026-40a3-bc90-eae8d3d385e4",
+    "user_id": "155a30d6-cd32-4ea0-a11b-3db0f85c2692",
+    "course_id": "course_001",
+    "completed": true,
+    "progress": 100,
+    "enrolled_at": "2026-04-23T17:15:43.561957+00:00",
+    "completed_at": "2026-04-23T17:16:02.823890+00:00"
+  }
+]

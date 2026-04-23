@@ -1,0 +1,122 @@
+[
+  {
+    "notification_id": "7347105f-bdb8-4a03-af12-d2e3a08dc492",
+    "user_id": "3b473d1e-c1ba-4f8f-b48c-5ede7fc4d5db",
+    "title": "Course Enrolled!",
+    "message": "You're now enrolled in \"Pregnancy Basics: Your First Trimester\". Start learning at your own pace!",
+    "read": false,
+    "created_at": "2026-04-22T13:55:29.557672+00:00"
+  },
+  {
+    "notification_id": "8124c167-1dc5-4e28-9f05-22f7f8cf11f5",
+    "user_id": "3b473d1e-c1ba-4f8f-b48c-5ede7fc4d5db",
+    "title": "\ud83c\udf89 Course Completed!",
+    "message": "Congratulations! You've completed \"Pregnancy Basics: Your First Trimester\". Your certificate is ready to download.",
+    "read": false,
+    "created_at": "2026-04-22T13:55:29.609686+00:00"
+  },
+  {
+    "notification_id": "4982cc86-95b7-409e-8f63-b5611c2a0381",
+    "user_id": "77969a92-fc05-416e-b7ae-02e1c09b6904",
+    "title": "Pregnancy info updated!",
+    "message": "Your pregnancy is now at week 1. Check out personalized tips!",
+    "read": true,
+    "created_at": "2026-04-22T14:04:54.934433+00:00"
+  },
+  {
+    "notification_id": "0c99eb51-dae3-4d95-a499-1bbdc3175cdb",
+    "user_id": "77969a92-fc05-416e-b7ae-02e1c09b6904",
+    "title": "Pregnancy info updated!",
+    "message": "Your pregnancy is now at week 1. Check out personalized tips!",
+    "read": true,
+    "created_at": "2026-04-22T14:04:56.914132+00:00"
+  },
+  {
+    "notification_id": "51bf1e79-f2cd-471c-bd5e-7b5c55017984",
+    "user_id": "77969a92-fc05-416e-b7ae-02e1c09b6904",
+    "title": "Course Enrolled!",
+    "message": "You're now enrolled in \"Pregnancy Basics: Your First Trimester\". Start learning at your own pace!",
+    "read": true,
+    "created_at": "2026-04-22T14:43:24.244359+00:00"
+  },
+  {
+    "notification_id": "be1b83c0-6072-42f2-86e8-fa29bce8176a",
+    "user_id": "77969a92-fc05-416e-b7ae-02e1c09b6904",
+    "title": "\ud83c\udf89 Course Completed!",
+    "message": "Congratulations! You've completed \"Pregnancy Basics: Your First Trimester\". Your certificate is ready to download.",
+    "read": true,
+    "created_at": "2026-04-22T14:43:52.858253+00:00"
+  },
+  {
+    "notification_id": "fa9ba4c4-c9c9-4688-b1db-89973ea45046",
+    "user_id": "77969a92-fc05-416e-b7ae-02e1c09b6904",
+    "title": "Course Enrolled!",
+    "message": "You're now enrolled in \"Healthy Eating During Pregnancy\". Start learning at your own pace!",
+    "read": true,
+    "created_at": "2026-04-22T15:22:12.172173+00:00"
+  },
+  {
+    "notification_id": "4d22d55e-3a5d-48f0-98fb-3424bfb06b78",
+    "user_id": "77969a92-fc05-416e-b7ae-02e1c09b6904",
+    "title": "Pregnancy info updated!",
+    "message": "Your pregnancy is now at week 2. Check out personalized tips!",
+    "read": true,
+    "created_at": "2026-04-22T15:24:10.287477+00:00"
+  },
+  {
+    "notification_id": "a5fb0c56-1379-4993-9f88-8289d75fe9d9",
+    "user_id": "3d4c2212-c835-4bb4-8abb-11aa1514257d",
+    "title": "Pregnancy info updated!",
+    "message": "Your pregnancy is now at week 12. Check out personalized tips!",
+    "read": false,
+    "created_at": "2026-04-22T16:19:07.911265+00:00"
+  },
+  {
+    "notification_id": "60770b00-74fd-4bdd-9a9e-2a885e7f7497",
+    "user_id": "3d4c2212-c835-4bb4-8abb-11aa1514257d",
+    "title": "Course Enrolled!",
+    "message": "You're now enrolled in \"Pregnancy Basics: Your First Trimester\". Start learning at your own pace!",
+    "read": false,
+    "created_at": "2026-04-22T16:19:17.982058+00:00"
+  },
+  {
+    "notification_id": "c3f113fc-545f-423e-b3c8-018b16a5f7c8",
+    "user_id": "155a30d6-cd32-4ea0-a11b-3db0f85c2692",
+    "title": "Pregnancy info updated!",
+    "message": "Your pregnancy is now at week 3. Check out personalized tips!",
+    "read": true,
+    "created_at": "2026-04-23T17:15:28.683880+00:00"
+  },
+  {
+    "notification_id": "d1ccd624-c007-4ea2-a521-b028062deec8",
+    "user_id": "155a30d6-cd32-4ea0-a11b-3db0f85c2692",
+    "title": "Course Enrolled!",
+    "message": "You're now enrolled in \"Pregnancy Basics: Your First Trimester\". Start learning at your own pace!",
+    "read": true,
+    "created_at": "2026-04-23T17:15:43.572518+00:00"
+  },
+  {
+    "notification_id": "4d05a8a2-cbee-4612-bad2-1b368cc51d01",
+    "user_id": "155a30d6-cd32-4ea0-a11b-3db0f85c2692",
+    "title": "\ud83c\udf89 Course Completed!",
+    "message": "Congratulations! You've completed \"Pregnancy Basics: Your First Trimester\". Your certificate is ready to download.",
+    "read": true,
+    "created_at": "2026-04-23T17:16:02.894170+00:00"
+  },
+  {
+    "notification_id": "95ab40af-6c4e-46bd-a06d-cd0fa13af3ee",
+    "user_id": "77969a92-fc05-416e-b7ae-02e1c09b6904",
+    "title": "Pregnancy info updated!",
+    "message": "Your pregnancy is now at week 4. Check out personalized tips!",
+    "read": true,
+    "created_at": "2026-04-23T17:47:59.525318+00:00"
+  },
+  {
+    "notification_id": "651b6cba-9c79-4b10-a97f-587559c2befa",
+    "user_id": "155a30d6-cd32-4ea0-a11b-3db0f85c2692",
+    "title": "Pregnancy info updated!",
+    "message": "Your pregnancy is now at week 9. Check out personalized tips!",
+    "read": true,
+    "created_at": "2026-04-23T18:03:32.993998+00:00"
+  }
+]

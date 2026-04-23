@@ -1,0 +1,94 @@
+{
+  "project_name": "Empowered Pregnancy",
+  "archetype": "1 (Organic & Earthy) combined with requested Medical Blue & Green theme",
+  "theme_mode": "light",
+  "design_philosophy": "Emotional trust, professional medical-grade, clean, safe. Feature-rich but visually minimal. Premium healthcare startup feel.",
+  "colors": {
+    "primary": "#2E86DE",
+    "secondary": "#FFFFFF",
+    "accent": "#58D68D",
+    "background": "#EAF6FF",
+    "text_main": "#1E293B",
+    "text_muted": "#475569",
+    "border_light": "#D1E8FA",
+    "error": "#EF4444",
+    "warning": "#F59E0B"
+  },
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Manrope",
+    "rules": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight font-bold",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-semibold",
+      "h3": "text-xl sm:text-2xl tracking-tight font-medium",
+      "body": "text-base leading-relaxed text-[#475569]",
+      "overline": "text-xs tracking-[0.2em] uppercase font-bold text-[#2E86DE]"
+    }
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous Spacing. Use p-8 to p-12 for standard containers. Give content breathing room to feel premium.",
+    "dashboard_grid": "Control Room layout: Tight gap-6, full height stretch items, flat solid surfaces, NO glassmorphism for data panels.",
+    "marketing_grid": "Asymmetric, overlapping sections, massive padding (py-24). Avoid purely center-aligned generic blocks."
+  },
+  "components_strategy": {
+    "buttons": "rounded-2xl font-semibold transition-all duration-300. Primary: bg-[#2E86DE] text-white hover:bg-[#256BB3]. Accent: bg-[#58D68D] text-white hover:bg-[#48B877].",
+    "cards": "bg-white border border-[#D1E8FA] shadow-sm rounded-2xl p-6. Hover: shadow-md -translate-y-1 transition-all duration-300.",
+    "glassmorphism": "Only for sticky headers on the marketing page: backdrop-blur-xl bg-[#EAF6FF]/80 border-b border-[#D1E8FA].",
+    "inputs": "Shadcn-based but customized: rounded-xl border-[#D1E8FA] focus:ring-2 focus:ring-[#2E86DE] focus:border-transparent bg-white."
+  },
+  "images": {
+    "hero_background": {
+      "url": "https://images.pexels.com/photos/1103970/pexels-photo-1103970.jpeg",
+      "description": "Sophisticated smooth blue abstract curves. Use as absolute background with 10-20% opacity over the #EAF6FF background.",
+      "category": "background"
+    },
+    "hero_portrait": {
+      "url": "https://images.unsplash.com/photo-1762538676770-b4215eff3d74",
+      "description": "Pregnant woman laughing outdoors, creates emotional connection and trust.",
+      "category": "hero"
+    },
+    "why_choose_us": {
+      "url": "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133",
+      "description": "Female doctor consulting patient. Builds medical credibility.",
+      "category": "content"
+    },
+    "embryo_center": {
+      "url": "https://images.unsplash.com/photo-1596213281525-7811bbc7c1c3",
+      "description": "Ultrasound reference for the center of the embryo chakra visualization.",
+      "category": "visualization"
+    },
+    "certificate_preview": {
+      "url": "https://images.unsplash.com/photo-1692255359792-bc8bf9985925",
+      "description": "Medical certificate aesthetic preview for the courses section.",
+      "category": "preview"
+    }
+  },
+  "features": {
+    "landing_page": {
+      "hero": "Emotional headline. Side-by-side layout with 'hero_portrait'. Use large typography and high-contrast primary CTA.",
+      "embryo_visualization": "CRITICAL: Implement a 9-node circular 'chakra-style' layout using framer-motion. The nodes form a circle. Clicking a month rotates it to focus and updates the central content area with medical-style details.",
+      "why_choose_us": "Bento grid (Tetris style) mixing text value props and the 'why_choose_us' image.",
+      "testimonials": "Card grid or smooth marquee to show real mother success stories.",
+      "ai_assistant_preview": "Floating bottom-right button triggering a chat panel preview."
+    },
+    "dashboard": {
+      "layout": "Sidebar navigation (medical blue active states) + main content area (#EAF6FF background).",
+      "pregnancy_tracker": "Prominent progress bar tracking week 1 to 40, updating visual milestones.",
+      "courses": "Grid of course cards. Use distinct badges for 'Free' vs 'Premium'. Stripe integration logic on Premium.",
+      "community": "Forum layout. Unlimited nested replies implemented with left-indented borders (e.g. border-l-2 border-[#D1E8FA] pl-4).",
+      "ai_chatbot": "Persistent floating panel across all dashboard pages with thumbs up/down, clear chat, and typing animation."
+    }
+  },
+  "technical_rules": {
+    "icons": "Use lucide-react. Prefer medical icons: Activity, HeartPulse, Stethoscope, Baby.",
+    "testing": "All interactive elements MUST have 'data-testid' attribute (e.g., data-testid='course-enroll-button').",
+    "animations": "Use framer-motion heavily for the embryo chakra visualization (layout animations, rotations) and page transitions.",
+    "fonts_installation": "Add Outfit and Manrope via Google Fonts in index.html or global CSS."
+  },
+  "instructions_to_main_agent": [
+    "Follow the color palette STRICTLY. Do not use generic Tailwind colors like blue-500 if the primary hex #2E86DE can be used.",
+    "The '9-month embryo development visualization' must be an interactive CSS/JS component, not just a static image. Arrange 9 buttons/divs in a circle using trigonometry (Math.cos/sin) and animate them.",
+    "Build the AI chatbot UI to match a medical application: clean white bubbles for the bot, blue bubbles for the user, soft shadows.",
+    "For the Courses feature, ensure Stripe checkout flow is visually distinct and secure-looking."
+  ]
+}

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BabyCare (HTML + JS + PHP)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>BabyCare</h1>
+        <p class="subtitle">Converted stack: HTML/CSS/JS + PHP + MySQL</p>
+        <nav>
+            <button data-page="home" onclick="showPage('home')">Home</button>
+            <button data-page="login" onclick="showPage('login')">Login</button>
+            <button data-page="register" onclick="showPage('register')">Register</button>
+            <button data-page="dashboard" onclick="showPage('dashboard')" id="dashboardBtn" style="display:none;">Dashboard</button>
+            <button data-page="courses" onclick="showPage('courses')">Courses</button>
+            <button data-page="community" onclick="showPage('community')">Community</button>
+            <button data-page="bookmarks" onclick="showPage('bookmarks')" id="bookmarksBtn" style="display:none;">Bookmarks</button>
+            <button data-page="notifications" onclick="showPage('notifications')" id="notificationsBtn" style="display:none;">Notifications</button>
+            <button onclick="logout()" id="logoutBtn" style="display:none;">Logout</button>
+        </nav>
+    </header>
+
+    <main>
+        <div id="home" class="page">
+            <h2>Welcome to BabyCare</h2>
+            <p>Your pregnancy and parenting companion in a fully converted non-React stack.</p>
+            <form id="newsletterForm" class="inline-form">
+                <input type="email" id="newsletterEmail" placeholder="Subscribe to newsletter" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+
+        <div id="login" class="page" style="display:none;">
+            <h2>Login</h2>
+            <form id="loginForm">
+                <input type="email" id="loginEmail" placeholder="Email" required>
+                <input type="password" id="loginPassword" placeholder="Password" required>
+                <button type="submit">Login</button>
+            </form>
+        </div>
+
+        <div id="register" class="page" style="display:none;">
+            <h2>Register</h2>
+            <form id="registerForm">
+                <input type="text" id="regName" placeholder="Name" required>
+                <input type="email" id="regEmail" placeholder="Email" required>
+                <input type="password" id="regPassword" placeholder="Password" required>
+                <button type="submit">Register</button>
+            </form>
+        </div>
+
+        <div id="dashboard" class="page" style="display:none;">
+            <h2>Dashboard</h2>
+            <div id="userInfo"></div>
+            <form id="profileForm" class="inline-form">
+                <input type="number" id="pregnancyWeek" min="0" max="42" placeholder="Pregnancy Week">
+                <input type="date" id="dueDate">
+                <button type="submit">Update Profile</button>
+            </form>
+            <div id="dashboardStats"></div>
+        </div>
+
+        <div id="courses" class="page" style="display:none;">
+            <h2>Courses</h2>
+            <div id="coursesList"></div>
+        </div>
+
+        <div id="community" class="page" style="display:none;">
+            <h2>Community</h2>
+            <form id="postForm">
+                <input type="text" id="postTitle" placeholder="Post title" required>
+                <input type="text" id="postCategory" placeholder="Category (General, Nutrition, etc)">
+                <textarea id="postContent" placeholder="Write your post..." required></textarea>
+                <button type="submit">Create Post</button>
+            </form>
+            <div id="postsList"></div>
+        </div>
+
+        <div id="bookmarks" class="page" style="display:none;">
+            <h2>Bookmarks</h2>
+            <div id="bookmarksList"></div>
+        </div>
+
+        <div id="notifications" class="page" style="display:none;">
+            <h2>Notifications</h2>
+            <button id="markReadBtn">Mark all as read</button>
+            <div id="notificationsList"></div>
+        </div>
+
+        <div id="payment-success" class="page" style="display:none;">
+            <h2>Payment Status</h2>
+            <div id="paymentStatusBox" class="status-box">
+                <p class="muted">Waiting for payment session verification...</p>
+            </div>
+            <div class="actions">
+                <button onclick="showPage('courses')">Back to Courses</button>
+                <button onclick="showPage('dashboard')">Go to Dashboard</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>

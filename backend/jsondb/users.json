@@ -1,0 +1,62 @@
+[
+  {
+    "user_id": "2622a458-d841-4c44-beec-bdee8f735c0c",
+    "email": "alljson@example.com",
+    "password_hash": "$2b$12$EKxZtrPjyK5R0gknpT94nuqZ2K63GIbYwYHb8usqxhsqO6W5/xNPO",
+    "name": "AllJson User",
+    "google_id": null,
+    "pregnancy_week": 0,
+    "due_date": null,
+    "created_at": "2026-04-22T13:50:04.335946+00:00"
+  },
+  {
+    "user_id": "3b473d1e-c1ba-4f8f-b48c-5ede7fc4d5db",
+    "email": "smoke_1776866128796008@example.com",
+    "password_hash": "$2b$12$UPVxqcr3wUIUIEOAXv.Fd.xsHtwYtDgcHazgDYr8puIoQsYYuOuh2",
+    "name": "Smoke User",
+    "google_id": null,
+    "pregnancy_week": 0,
+    "due_date": null,
+    "created_at": "2026-04-22T13:55:29.105617+00:00"
+  },
+  {
+    "user_id": "77969a92-fc05-416e-b7ae-02e1c09b6904",
+    "email": "adivesh@gmail.com",
+    "password_hash": "$2b$12$OMavAENRj39oEvxftcDJX.97zOr6GJqMJc4hWGcqJGCkPHt64pDZC",
+    "name": "Adivesh",
+    "google_id": null,
+    "pregnancy_week": 4,
+    "due_date": "2027-01-20",
+    "created_at": "2026-04-22T14:04:42.648464+00:00"
+  },
+  {
+    "user_id": "756da37d-9c2d-46c3-b03b-822cd0751d0c",
+    "email": "shiva@gmail.com",
+    "password_hash": "$2b$12$By.5RPJBs.ld3bzWCf61bePv7oQsEJYnKejvAO8SHQnXrUJR09Kma",
+    "name": "Shiva",
+    "google_id": null,
+    "pregnancy_week": 0,
+    "due_date": null,
+    "created_at": "2026-04-22T15:55:27.619469+00:00"
+  },
+  {
+    "user_id": "3d4c2212-c835-4bb4-8abb-11aa1514257d",
+    "email": "shiva1@gmail.com",
+    "password_hash": "$2b$12$/kd8AcPcNBlEszDkJNC/h.NpTWySwTKrp38Us/O70zf4/VTa1DyN2",
+    "name": "Shiva",
+    "google_id": null,
+    "pregnancy_week": 12,
+    "due_date": "2027-01-20",
+    "created_at": "2026-04-22T16:18:58.687207+00:00"
+  },
+  {
+    "user_id": "155a30d6-cd32-4ea0-a11b-3db0f85c2692",
+    "email": "adiveshsanagi99@gmail.com",
+    "password_hash": "$2b$12$gV8EwatHPWJvG.e2q8x3V.8Uq5xy7kJhIk7rkpaxhU8zjIzwmkxB6",
+    "name": "Adivesh Mallikarjun Sanagi",
+    "google_id": null,
+    "pregnancy_week": 9,
+    "due_date": "2027-01-07",
+    "created_at": "2026-04-23T14:50:09.436327+00:00"
+  }
+]
